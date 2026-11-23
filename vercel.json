@@ -2,20 +2,112 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Chris-Musa-Campaign-Overview-Since-Launch-11-04-26",
+      "destination": "/Chris-Musa-Campaign-Overview-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Campaign-Overview-Since-Launch-11-04-26.html",
+      "destination": "/Chris-Musa-Campaign-Overview-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Auto-Campaign-Performance-Since-Launch-11-04-26",
+      "destination": "/Chris-Musa-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Auto-Campaign-Performance-Since-Launch-11-04-26.html",
+      "destination": "/Chris-Musa-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Home-Campaign-Performance-Since-Launch-11-04-26",
+      "destination": "/Chris-Musa-Home-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Home-Campaign-Performance-Since-Launch-11-04-26.html",
+      "destination": "/Chris-Musa-Home-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Inbound-Call-Review-11-04-26",
+      "destination": "/Chris-Musa-Inbound-Call-Review-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Inbound-Call-Review-11-04-26.html",
+      "destination": "/Chris-Musa-Inbound-Call-Review-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Lead-to-Sale-Gap-Analysis-11-04-26",
+      "destination": "/Chris-Musa-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Lead-to-Sale-Gap-Analysis-11-04-26.html",
+      "destination": "/Chris-Musa-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Monthly-Sales-by-Source-11-04-26",
+      "destination": "/Chris-Musa-Monthly-Sales-by-Source-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Monthly-Sales-by-Source-11-04-26.html",
+      "destination": "/Chris-Musa-Monthly-Sales-by-Source-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Source-ZIP-Sales-11-04-26",
+      "destination": "/Chris-Musa-Source-ZIP-Sales-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-Source-ZIP-Sales-11-04-26.html",
+      "destination": "/Chris-Musa-Source-ZIP-Sales-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chris-Musa-ZIP-Sales-11-04-26.csv",
+      "destination": "/Chris-Musa-ZIP-Sales-11-23-26.csv",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
