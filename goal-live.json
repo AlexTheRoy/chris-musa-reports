@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-26T22:42:37-06:00",
+ "through": "2026-12-25",
+ "best": "8am to 11am MT",
+ "kind": "quote",
+ "clear": false,
+ "basis": "18.5% of leads in these hours were quoted (49 of 265), against 16.2% at other times. This is an early signal. The gap is small enough that it could change as more leads are quoted.",
+ "leads": 709,
+ "quoted": 121,
+ "sold": 21,
+ "upload": 11898
+}
